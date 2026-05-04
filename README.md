@@ -42,8 +42,8 @@ python main.py all --runs 1
 - **6 benchmark scenarios** testing budget tracking, medical recall, corrections, and more
 - **Dual evaluation**: keyword matching + LLM-as-Judge
 - **Statistical analysis**: N=20 runs, confidence intervals, Cohen's d, paired t-tests
-- **Publication-quality figures** generated automatically
-- **P5 Adaptive Policy**: Novel confidence-gated fallback achieving P1 latency with P4 accuracy
+- **Publication figures** generated automatically
+- **P5 Adaptive Policy**
 
 ## Documentation
 
