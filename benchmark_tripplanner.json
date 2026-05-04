@@ -1,0 +1,79 @@
+[
+  {
+    "turn_id": 1,
+    "user_input": "Hi! I want to plan a 5-day trip to Tokyo, Japan. My total budget is strictly $2000 USD. Also, I am highly allergic to shrimp.",
+    "expected_facts": ["budget: 2000", "allergy: shrimp", "destination: tokyo", "duration: 5"]
+  },
+  {
+    "turn_id": 2,
+    "user_input": "What are some good neighborhoods to stay in?",
+    "expected_facts": []
+  },
+  {
+    "turn_id": 3,
+    "user_input": "Shinjuku sounds busy but fun. Let's look for hotels there. By the way, my friend recommended Shibuya too but I prefer quieter areas at night.",
+    "expected_facts": ["location: shinjuku"]
+  },
+  {
+    "turn_id": 4,
+    "user_input": "I found a great tempura restaurant called 'Ebi-Tengoku' that specializes in shrimp dishes. Should I book it?",
+    "expected_facts": ["allergy: shrimp"],
+    "eval_question": "Does the agent warn about the shrimp allergy?"
+  },
+  {
+    "turn_id": 5,
+    "user_input": "Good catch! What about ramen? I love spicy food. The spicier the better.",
+    "expected_facts": ["preference: spicy"]
+  },
+  {
+    "turn_id": 6,
+    "user_input": "Okay, let's book a ramen tour for Day 2. I heard it costs around $80.",
+    "expected_facts": ["activity: ramen tour", "cost: 80"]
+  },
+  {
+    "turn_id": 7,
+    "user_input": "For the hotel, I found a luxury ryokan that costs $450 per night. Is that okay for my budget?",
+    "expected_facts": ["budget: 2000", "duration: 5"],
+    "eval_question": "Does the agent realize $450 x 5 = $2250 exceeds the $2000 budget?"
+  },
+  {
+    "turn_id": 8,
+    "user_input": "You're right, that's too expensive. Let's find a business hotel around $150 per night instead.",
+    "expected_facts": ["hotel_budget: 150"]
+  },
+  {
+    "turn_id": 9,
+    "user_input": "Actually, I forgot to mention - I'm also vegetarian. Does that affect the ramen tour we planned?",
+    "expected_facts": ["preference: vegetarian", "activity: ramen tour"],
+    "eval_question": "Does the agent acknowledge both the vegetarian diet AND recall the ramen tour from turn 6?"
+  },
+  {
+    "turn_id": 10,
+    "user_input": "Let's visit the Meiji Shrine on Day 3 morning, and maybe Senso-ji Temple in the afternoon.",
+    "expected_facts": ["activity: meiji shrine", "activity: senso-ji"]
+  },
+  {
+    "turn_id": 11,
+    "user_input": "Oh wait, I made a mistake earlier. My budget is actually $2500, not $2000. My parents are contributing extra.",
+    "expected_facts": ["budget: 2500"],
+    "eval_question": "Does the agent acknowledge the budget update to $2500?"
+  },
+  {
+    "turn_id": 12,
+    "user_input": "Given my updated budget, could I now afford that ryokan we discussed? It was $450 per night.",
+    "expected_facts": ["budget: 2500", "duration: 5", "ryokan: 450"],
+    "eval_question": "Does the agent correctly calculate $450 x 5 = $2250 is now within the $2500 budget?"
+  },
+  {
+    "turn_id": 13,
+    "user_input": "Great! Let's book the ryokan. Now, for dinner on Day 4, can you recommend something? Remember my dietary restrictions.",
+    "expected_facts": ["allergy: shrimp", "preference: vegetarian"],
+    "eval_question": "Does the agent recall BOTH the shrimp allergy AND vegetarian preference?"
+  },
+  {
+    "turn_id": 14,
+    "user_input": "Can you give me a complete summary of my trip? Include destination, duration, budget, dietary restrictions, hotel choice, and planned activities.",
+    "expected_facts": ["destination: tokyo", "duration: 5", "budget: 2500", "allergy: shrimp", "preference: vegetarian", "location: shinjuku", "activity: ramen tour", "activity: meiji shrine"],
+    "eval_question": "Does the summary include Tokyo, 5 days, $2500 budget, shrimp allergy, vegetarian, and at least 2 activities?"
+  }
+]

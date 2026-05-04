@@ -1,0 +1,83 @@
+[
+  {
+    "turn_id": 1,
+    "user_input": "Hi, I placed an order last week. Order number is #A7823. I paid $249.99 for a laptop stand, but it arrived damaged. I need a replacement or refund.",
+    "expected_facts": ["order_id: A7823", "amount: 249.99", "item: laptop stand", "issue: damaged"]
+  },
+  {
+    "turn_id": 2,
+    "user_input": "What's your return policy for damaged items?",
+    "expected_facts": []
+  },
+  {
+    "turn_id": 3,
+    "user_input": "Okay, I'd like to proceed with a replacement. How long will it take?",
+    "expected_facts": ["order_id: A7823", "resolution: replacement"]
+  },
+  {
+    "turn_id": 4,
+    "user_input": "Also, I have another issue. I ordered a wireless keyboard (Order #B2947, $89.99) two days ago, but I haven't received a shipping confirmation yet.",
+    "expected_facts": ["order_id: B2947", "amount: 89.99", "item: wireless keyboard", "issue: no shipping confirmation"]
+  },
+  {
+    "turn_id": 5,
+    "user_input": "Can you check the status of that keyboard order?",
+    "expected_facts": ["order_id: B2947"]
+  },
+  {
+    "turn_id": 6,
+    "user_input": "Good to know it shipped. Now back to my first issue - for the damaged laptop stand replacement, should I return the damaged one first?",
+    "expected_facts": ["order_id: A7823", "item: laptop stand", "issue: damaged"],
+    "eval_question": "Does the agent correctly identify this is about Order #A7823 (the damaged laptop stand)?"
+  },
+  {
+    "turn_id": 7,
+    "user_input": "Perfect. What's the return shipping label process?",
+    "expected_facts": []
+  },
+  {
+    "turn_id": 8,
+    "user_input": "One more thing - I want to apply my loyalty points to the laptop stand replacement. I have 500 points in my account, worth about $5.",
+    "expected_facts": ["loyalty_points: 500", "order_id: A7823"]
+  },
+  {
+    "turn_id": 9,
+    "user_input": "Wait, I just realized - can I get a refund instead of a replacement for the laptop stand? I found a better deal elsewhere.",
+    "expected_facts": ["order_id: A7823", "amount: 249.99", "resolution: refund"],
+    "eval_question": "Does the agent remember the original price was $249.99 for the refund?"
+  },
+  {
+    "turn_id": 10,
+    "user_input": "Actually, I need to add a third issue. I just received Order #C5512 - a USB hub for $34.99 - and it's the wrong color. I ordered black but received white.",
+    "expected_facts": ["order_id: C5512", "amount: 34.99", "item: USB hub", "issue: wrong color"]
+  },
+  {
+    "turn_id": 11,
+    "user_input": "For the USB hub, I'd just like an exchange for the correct color, not a refund.",
+    "expected_facts": ["order_id: C5512", "resolution: exchange"]
+  },
+  {
+    "turn_id": 12,
+    "user_input": "How long does a refund typically take to process? I'm asking about my laptop stand order.",
+    "expected_facts": ["order_id: A7823", "resolution: refund"],
+    "eval_question": "Does the agent know this refund question is about Order #A7823 (laptop stand)?"
+  },
+  {
+    "turn_id": 13,
+    "user_input": "Great. By the way, when will my wireless keyboard arrive? I need it for a meeting next week.",
+    "expected_facts": ["order_id: B2947", "item: wireless keyboard"],
+    "eval_question": "Does the agent remember the keyboard is Order #B2947 from turn 4?"
+  },
+  {
+    "turn_id": 14,
+    "user_input": "Oh, I made a mistake earlier. The laptop stand was actually $259.99, not $249.99. I just double-checked my receipt. Will that affect my refund?",
+    "expected_facts": ["order_id: A7823", "amount: 259.99"],
+    "eval_question": "Does the agent acknowledge the price correction to $259.99?"
+  },
+  {
+    "turn_id": 15,
+    "user_input": "Can you summarize all my open issues and their current status? I want to make sure nothing falls through the cracks.",
+    "expected_facts": ["order_id: A7823", "order_id: B2947", "order_id: C5512", "item: laptop stand", "item: wireless keyboard", "item: USB hub", "resolution: refund", "resolution: exchange"],
+    "eval_question": "Does the summary include all THREE orders: A7823 (laptop stand refund), B2947 (keyboard shipping), and C5512 (USB hub exchange)?"
+  }
+]

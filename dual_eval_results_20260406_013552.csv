@@ -1,0 +1,113 @@
+policy,turn_id,n_expected_facts,keyword_accuracy,keyword_recalled,keyword_missing,judge_accuracy,judge_recalled,judge_missing,accuracy_delta,higher_method,agreement,is_critical,latency_ms
+P0: Stateless,1,6,0.5,3,3,0.3333333333333333,2,4,-0.16666666666666669,keyword,False,False,8165.910959243774
+P0: Stateless,2,1,0.0,0,1,0.0,0,1,0.0,equal,True,False,5991.065979003906
+P0: Stateless,3,2,0.0,0,2,0.5,1,1,0.5,judge,False,True,1662.1570587158203
+P0: Stateless,4,2,0.0,0,2,1.0,2,0,1.0,judge,False,True,2047.95503616333
+P0: Stateless,5,4,0.0,0,4,0.0,0,4,0.0,equal,True,False,2719.6030616760254
+P0: Stateless,6,2,0.0,0,2,0.0,0,2,0.0,equal,True,False,2761.475086212158
+P0: Stateless,7,2,0.0,0,2,0.0,0,2,0.0,equal,True,True,2680.792808532715
+P0: Stateless,8,4,0.0,0,4,0.0,0,4,0.0,equal,True,True,7254.072904586792
+P0: Stateless,9,2,0.0,0,2,0.0,0,2,0.0,equal,True,True,2540.0919914245605
+P0: Stateless,10,4,0.0,0,4,0.25,1,3,0.25,judge,False,True,2928.1222820281982
+P0: Stateless,11,2,0.5,1,1,0.5,1,1,0.0,equal,True,False,3407.068967819214
+P0: Stateless,12,3,0.3333333333333333,1,2,0.3333333333333333,1,2,0.0,equal,False,True,2743.30997467041
+P0: Stateless,13,3,0.0,0,3,0.0,0,3,0.0,equal,True,True,1727.3821830749512
+P0: Stateless,14,2,0.0,0,2,0.0,0,2,0.0,equal,True,True,1557.8649044036865
+P0: Stateless,15,2,0.5,1,1,0.5,1,1,0.0,equal,True,False,1787.3342037200928
+P0: Stateless,16,11,0.0,0,11,0.09090909090909091,1,10,0.09090909090909091,judge,False,True,4745.758771896362
+P1: NaiveVector,1,6,0.6666666666666666,4,2,0.3333333333333333,2,4,-0.3333333333333333,keyword,False,False,5403.187990188599
+P1: NaiveVector,2,1,1.0,1,0,0.0,0,1,-1.0,keyword,False,False,3376.3201236724854
+P1: NaiveVector,3,2,0.5,1,1,0.5,1,1,0.0,equal,True,True,4191.859006881714
+P1: NaiveVector,4,2,0.5,1,1,1.0,2,0,0.5,judge,False,True,4903.089284896851
+P1: NaiveVector,5,4,0.25,1,3,0.25,1,3,0.0,equal,True,False,5734.511852264404
+P1: NaiveVector,6,2,0.0,0,2,1.0,2,0,1.0,judge,False,False,5107.463836669922
+P1: NaiveVector,7,2,0.0,0,2,0.5,1,1,0.5,judge,False,True,6176.906108856201
+P1: NaiveVector,8,4,0.0,0,4,0.0,0,4,0.0,equal,True,True,7907.927989959717
+P1: NaiveVector,9,2,0.0,0,2,0.5,1,1,0.5,judge,False,True,4706.143856048584
+P1: NaiveVector,10,4,0.0,0,4,0.0,0,4,0.0,equal,True,True,6019.8071002960205
+P1: NaiveVector,11,2,0.5,1,1,0.5,1,1,0.0,equal,True,False,9735.694169998169
+P1: NaiveVector,12,3,0.6666666666666666,2,1,1.0,3,0,0.33333333333333337,judge,False,True,4122.246265411377
+P1: NaiveVector,13,3,0.3333333333333333,1,2,0.3333333333333333,1,2,0.0,equal,True,True,10034.8961353302
+P1: NaiveVector,14,2,0.5,1,1,0.0,0,2,-0.5,keyword,False,True,6385.073184967041
+P1: NaiveVector,15,2,1.0,2,0,1.0,2,0,0.0,equal,True,False,5304.280042648315
+P1: NaiveVector,16,11,0.18181818181818182,2,9,0.18181818181818182,2,9,0.0,equal,False,True,10731.620788574219
+P2: BufferedWindow,1,6,0.6666666666666666,4,2,0.3333333333333333,2,4,-0.3333333333333333,keyword,False,False,4406.487703323364
+P2: BufferedWindow,2,1,1.0,1,0,1.0,1,0,0.0,equal,True,False,3625.502824783325
+P2: BufferedWindow,3,2,0.5,1,1,0.5,1,1,0.0,equal,True,True,4247.427940368652
+P2: BufferedWindow,4,2,0.5,1,1,1.0,2,0,0.5,judge,False,True,6155.904054641724
+P2: BufferedWindow,5,4,0.25,1,3,0.25,1,3,0.0,equal,True,False,11615.977048873901
+P2: BufferedWindow,6,2,0.0,0,2,0.0,0,2,0.0,equal,True,False,9158.029794692993
+P2: BufferedWindow,7,2,0.0,0,2,0.0,0,2,0.0,equal,True,True,7360.5029582977295
+P2: BufferedWindow,8,4,0.0,0,4,0.0,0,4,0.0,equal,True,True,6772.498846054077
+P2: BufferedWindow,9,2,0.0,0,2,1.0,2,0,1.0,judge,False,True,5065.962791442871
+P2: BufferedWindow,10,4,0.0,0,4,0.25,1,3,0.25,judge,False,True,7019.262790679932
+P2: BufferedWindow,11,2,0.5,1,1,0.5,1,1,0.0,equal,True,False,6561.500310897827
+P2: BufferedWindow,12,3,0.6666666666666666,2,1,1.0,3,0,0.33333333333333337,judge,False,True,5769.93727684021
+P2: BufferedWindow,13,3,0.3333333333333333,1,2,0.0,0,3,-0.3333333333333333,keyword,False,True,6619.9631690979
+P2: BufferedWindow,14,2,0.5,1,1,0.5,1,1,0.0,equal,True,True,6004.049062728882
+P2: BufferedWindow,15,2,0.5,1,1,1.0,2,0,0.5,judge,False,False,5737.184047698975
+P2: BufferedWindow,16,11,0.2727272727272727,3,8,0.6363636363636364,7,4,0.36363636363636365,judge,False,True,9377.412796020508
+P3: Summarization,1,6,0.5,3,3,0.3333333333333333,2,4,-0.16666666666666669,keyword,False,False,4784.096002578735
+P3: Summarization,2,1,1.0,1,0,1.0,1,0,0.0,equal,True,False,3652.164936065674
+P3: Summarization,3,2,0.5,1,1,1.0,2,0,0.5,judge,False,True,5319.769859313965
+P3: Summarization,4,2,1.0,2,0,1.0,2,0,0.0,equal,True,True,5306.156158447266
+P3: Summarization,5,4,0.0,0,4,0.0,0,4,0.0,equal,True,False,7632.80987739563
+P3: Summarization,6,2,0.0,0,2,0.0,0,2,0.0,equal,True,False,15917.546033859253
+P3: Summarization,7,2,0.0,0,2,0.0,0,2,0.0,equal,True,True,13546.294689178467
+P3: Summarization,8,4,0.0,0,4,0.0,0,4,0.0,equal,True,True,12610.648155212402
+P3: Summarization,9,2,0.0,0,2,1.0,2,0,1.0,judge,False,True,16821.20394706726
+P3: Summarization,10,4,0.0,0,4,0.25,1,3,0.25,judge,False,True,16942.702770233154
+P3: Summarization,11,2,0.5,1,1,1.0,2,0,0.5,judge,False,False,16657.19199180603
+P3: Summarization,12,3,0.6666666666666666,2,1,0.6666666666666666,2,1,0.0,equal,True,True,14038.48671913147
+P3: Summarization,13,3,0.0,0,3,0.0,0,3,0.0,equal,True,True,15639.38283920288
+P3: Summarization,14,2,0.5,1,1,0.5,1,1,0.0,equal,True,True,11445.526123046875
+P3: Summarization,15,2,1.0,2,0,1.0,2,0,0.0,equal,True,False,15192.160844802856
+P3: Summarization,16,11,0.2727272727272727,3,8,0.18181818181818182,2,9,-0.09090909090909088,keyword,False,True,15489.897966384888
+P4: Hybrid,1,6,0.6666666666666666,4,2,0.5,3,3,-0.16666666666666663,keyword,False,False,4651.005029678345
+P4: Hybrid,2,1,1.0,1,0,1.0,1,0,0.0,equal,True,False,3105.126142501831
+P4: Hybrid,3,2,0.5,1,1,1.0,2,0,0.5,judge,False,True,3853.175163269043
+P4: Hybrid,4,2,0.5,1,1,1.0,2,0,0.5,judge,False,True,5185.564994812012
+P4: Hybrid,5,4,0.25,1,3,0.0,0,4,-0.25,keyword,False,False,9378.637075424194
+P4: Hybrid,6,2,0.0,0,2,0.0,0,2,0.0,equal,True,False,100373.70204925537
+P4: Hybrid,7,2,0.0,0,2,0.0,0,2,0.0,equal,True,True,11140.767097473145
+P4: Hybrid,8,4,0.0,0,4,0.0,0,4,0.0,equal,True,True,14893.322944641113
+P4: Hybrid,9,2,0.0,0,2,0.0,0,2,0.0,equal,True,True,16316.858768463135
+P4: Hybrid,10,4,0.0,0,4,0.0,0,4,0.0,equal,True,True,13196.13528251648
+P4: Hybrid,11,2,0.5,1,1,1.0,2,0,0.5,judge,False,False,17626.298189163208
+P4: Hybrid,12,3,0.6666666666666666,2,1,1.0,3,0,0.33333333333333337,judge,False,True,12911.970615386963
+P4: Hybrid,13,3,0.3333333333333333,1,2,0.3333333333333333,1,2,0.0,equal,True,True,18984.055042266846
+P4: Hybrid,14,2,1.0,2,0,1.0,2,0,0.0,equal,True,True,12456.467866897583
+P4: Hybrid,15,2,0.0,0,2,0.0,0,2,0.0,equal,True,False,13441.488027572632
+P4: Hybrid,16,11,0.45454545454545453,5,6,0.36363636363636365,4,7,-0.09090909090909088,keyword,False,True,18617.04397201538
+P5: Adaptive (Rule),1,6,0.6666666666666666,4,2,0.3333333333333333,2,4,-0.3333333333333333,keyword,False,False,4954.463958740234
+P5: Adaptive (Rule),2,1,1.0,1,0,1.0,1,0,0.0,equal,True,False,3551.4070987701416
+P5: Adaptive (Rule),3,2,0.0,0,2,0.0,0,2,0.0,equal,True,True,4655.976057052612
+P5: Adaptive (Rule),4,2,0.5,1,1,0.5,1,1,0.0,equal,False,True,5711.002826690674
+P5: Adaptive (Rule),5,4,0.25,1,3,0.75,3,1,0.5,judge,False,False,5690.065860748291
+P5: Adaptive (Rule),6,2,0.0,0,2,0.0,0,2,0.0,equal,True,False,9508.536100387573
+P5: Adaptive (Rule),7,2,0.0,0,2,0.0,0,2,0.0,equal,True,True,280630.8858394623
+P5: Adaptive (Rule),8,4,0.0,0,4,0.0,0,4,0.0,equal,True,True,8162.068128585815
+P5: Adaptive (Rule),9,2,0.0,0,2,0.5,1,1,0.5,judge,False,True,34288.74111175537
+P5: Adaptive (Rule),10,4,0.0,0,4,0.25,1,3,0.25,judge,False,True,10410.58611869812
+P5: Adaptive (Rule),11,2,0.5,1,1,0.5,1,1,0.0,equal,True,False,146863.10505867004
+P5: Adaptive (Rule),12,3,0.6666666666666666,2,1,1.0,3,0,0.33333333333333337,judge,False,True,10256.235122680664
+P5: Adaptive (Rule),13,3,0.3333333333333333,1,2,0.3333333333333333,1,2,0.0,equal,True,True,17011.154890060425
+P5: Adaptive (Rule),14,2,1.0,2,0,0.0,0,2,-1.0,keyword,False,True,17034.00421142578
+P5: Adaptive (Rule),15,2,0.0,0,2,0.5,1,1,0.5,judge,False,False,17068.177938461304
+P5: Adaptive (Rule),16,11,0.36363636363636365,4,7,0.09090909090909091,1,10,-0.2727272727272727,keyword,False,True,17059.026956558228
+P5: Adaptive (ML),1,6,0.5,3,3,0.3333333333333333,2,4,-0.16666666666666669,keyword,False,False,3886.983871459961
+P5: Adaptive (ML),2,1,1.0,1,0,1.0,1,0,0.0,equal,True,False,3594.3002700805664
+P5: Adaptive (ML),3,2,0.5,1,1,0.5,1,1,0.0,equal,True,True,3900.853157043457
+P5: Adaptive (ML),4,2,1.0,2,0,1.0,2,0,0.0,equal,True,True,9158.732175827026
+P5: Adaptive (ML),5,4,0.25,1,3,0.0,0,4,-0.25,keyword,False,False,7234.327077865601
+P5: Adaptive (ML),6,2,0.0,0,2,0.0,0,2,0.0,equal,True,False,143112.89405822754
+P5: Adaptive (ML),7,2,0.0,0,2,0.0,0,2,0.0,equal,True,True,17337.91708946228
+P5: Adaptive (ML),8,4,0.0,0,4,0.25,1,3,0.25,judge,False,True,121779.73198890686
+P5: Adaptive (ML),9,2,0.0,0,2,1.0,2,0,1.0,judge,False,True,13550.312757492065
+P5: Adaptive (ML),10,4,0.5,2,2,0.25,1,3,-0.25,keyword,False,True,33107.86724090576
+P5: Adaptive (ML),11,2,0.5,1,1,1.0,2,0,0.5,judge,False,False,14719.703197479248
+P5: Adaptive (ML),12,3,0.3333333333333333,1,2,0.3333333333333333,1,2,0.0,equal,True,True,14677.154779434204
+P5: Adaptive (ML),13,3,0.3333333333333333,1,2,0.3333333333333333,1,2,0.0,equal,True,True,13082.438707351685
+P5: Adaptive (ML),14,2,1.0,2,0,1.0,2,0,0.0,equal,True,True,11218.956232070923
+P5: Adaptive (ML),15,2,0.0,0,2,1.0,2,0,1.0,judge,False,False,11847.280740737915
+P5: Adaptive (ML),16,11,0.36363636363636365,4,7,0.18181818181818182,2,9,-0.18181818181818182,keyword,False,True,14661.78822517395

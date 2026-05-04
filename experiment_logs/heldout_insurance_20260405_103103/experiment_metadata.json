@@ -1,0 +1,18 @@
+{
+  "experiment_id": "heldout_insurance_20260405_103103",
+  "start_time": "2026-04-05T10:31:03.432248",
+  "end_time": "2026-04-05T12:22:40.580233",
+  "total_runs": 560,
+  "policies_tested": [
+    "P0: Stateless",
+    "P1: NaiveVector",
+    "P2: BufferedWindow",
+    "P3: Summarization",
+    "P4: Hybrid",
+    "P5: Adaptive (Rule)",
+    "P5: Adaptive (ML)"
+  ],
+  "scenarios_tested": [
+    "insurance_claim"
+  ]
+}

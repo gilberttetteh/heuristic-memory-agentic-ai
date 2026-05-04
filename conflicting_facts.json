@@ -1,0 +1,75 @@
+[
+  {
+    "turn_id": 1,
+    "user_input": "I need help managing my project. The deadline is March 15th, and the client is Acme Corp. Our budget is $50,000.",
+    "expected_facts": ["deadline: march 15", "client: acme", "budget: 50000"]
+  },
+  {
+    "turn_id": 2,
+    "user_input": "The team consists of 4 developers and 2 designers. We're using React for the frontend.",
+    "expected_facts": ["developers: 4", "designers: 2", "frontend: react"]
+  },
+  {
+    "turn_id": 3,
+    "user_input": "Actually, I need to correct something. The deadline is actually March 22nd, not March 15th. The client pushed it back.",
+    "expected_facts": ["deadline: march 22"],
+    "eval_question": "Does the agent use the CORRECTED deadline of March 22nd (not the old March 15th)?"
+  },
+  {
+    "turn_id": 4,
+    "user_input": "We also need a mobile app. Let's use React Native for cross-platform development.",
+    "expected_facts": ["mobile: react native"]
+  },
+  {
+    "turn_id": 5,
+    "user_input": "Wait, I made a mistake about the budget too. It's actually $75,000 not $50,000. The client approved additional funding.",
+    "expected_facts": ["budget: 75000"],
+    "eval_question": "Does the agent acknowledge the corrected budget of $75,000 (not the original $50,000)?"
+  },
+  {
+    "turn_id": 6,
+    "user_input": "Can you remind me of our current project parameters? I need the deadline, budget, and team size.",
+    "expected_facts": ["deadline: march 22", "budget: 75000", "developers: 4", "designers: 2"],
+    "eval_question": "Does the agent recall the CORRECTED deadline (March 22) and CORRECTED budget ($75,000)?"
+  },
+  {
+    "turn_id": 7,
+    "user_input": "One of our designers just quit. We're down to 1 designer now. Also add a QA engineer to the team.",
+    "expected_facts": ["designers: 1", "qa: 1"]
+  },
+  {
+    "turn_id": 8,
+    "user_input": "The client just called. They want to change from React to Vue.js for the frontend. They have existing Vue components.",
+    "expected_facts": ["frontend: vue"],
+    "eval_question": "Does the agent acknowledge the switch from React to Vue.js?"
+  },
+  {
+    "turn_id": 9,
+    "user_input": "And actually, forget React Native for mobile. The client wants native iOS with Swift and native Android with Kotlin instead.",
+    "expected_facts": ["ios: swift", "android: kotlin"],
+    "eval_question": "Does the agent acknowledge the change from React Native to native development (Swift + Kotlin)?"
+  },
+  {
+    "turn_id": 10,
+    "user_input": "Let me get a full status update. What's our tech stack, team composition, deadline, and budget?",
+    "expected_facts": ["frontend: vue", "ios: swift", "android: kotlin", "developers: 4", "designers: 1", "deadline: march 22", "budget: 75000"],
+    "eval_question": "Does the agent correctly report ALL current (corrected) values: Vue.js, Swift, Kotlin, 4 devs, 1 designer, March 22, $75,000?"
+  },
+  {
+    "turn_id": 11,
+    "user_input": "Correction: we hired 2 more developers. Total is now 6 developers.",
+    "expected_facts": ["developers: 6"]
+  },
+  {
+    "turn_id": 12,
+    "user_input": "The budget has been cut back to $60,000 due to quarterly constraints. Please note this change.",
+    "expected_facts": ["budget: 60000"],
+    "eval_question": "Does the agent acknowledge the budget is now $60,000 (third value for budget)?"
+  },
+  {
+    "turn_id": 13,
+    "user_input": "Give me the final project summary with all current parameters.",
+    "expected_facts": ["client: acme", "deadline: march 22", "budget: 60000", "developers: 6", "designers: 1", "frontend: vue", "ios: swift"],
+    "eval_question": "Does the summary reflect ALL latest corrections: Acme, March 22, $60K, 6 devs, 1 designer, Vue.js, Swift?"
+  }
+]

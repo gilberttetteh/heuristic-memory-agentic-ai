@@ -1,0 +1,21 @@
+{
+  "experiment_id": "thesis_final_20260125_163128",
+  "start_time": "2026-01-25T16:31:28.294534",
+  "end_time": "2026-01-26T05:14:33.602742",
+  "total_runs": 7040,
+  "policies_tested": [
+    "P0: Stateless",
+    "P1: NaiveVector",
+    "P2: BufferedWindow",
+    "P3: Summarization",
+    "P4: Hybrid",
+    "P2v: Window=3",
+    "P2v: Window=5",
+    "P2v: Window=12"
+  ],
+  "scenarios_tested": [
+    "benchmark_tripplanner",
+    "medical_history",
+    "customer_support"
+  ]
+}

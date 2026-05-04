@@ -1,0 +1,126 @@
+[
+  {
+    "turn_id": 1,
+    "user_input": "I'm planning my wedding. The date is June 14th, venue is The Grand Ballroom, and our total budget is $35,000. I have a severe peanut allergy.",
+    "expected_facts": ["date: june 14", "venue: grand ballroom", "budget: 35000", "allergy: peanut"]
+  },
+  {
+    "turn_id": 2,
+    "user_input": "We expect 120 guests. The ceremony starts at 3 PM and reception at 5 PM.",
+    "expected_facts": ["guests: 120", "ceremony: 3 pm", "reception: 5 pm"]
+  },
+  {
+    "turn_id": 3,
+    "user_input": "For flowers, I want peonies and roses. My fiance wants to add sunflowers. Budget for flowers is $3,000.",
+    "expected_facts": ["flowers: peonies", "flowers: roses", "flowers: sunflowers", "flower_budget: 3000"]
+  },
+  {
+    "turn_id": 4,
+    "user_input": "The photographer is Sarah Chen, she charges $4,500 for full day coverage.",
+    "expected_facts": ["photographer: sarah chen", "photo_cost: 4500"]
+  },
+  {
+    "turn_id": 5,
+    "user_input": "For the DJ, we hired Mike's Music at $2,000. We want a mix of jazz and pop for the reception.",
+    "expected_facts": ["dj: mike", "dj_cost: 2000", "music: jazz", "music: pop"]
+  },
+  {
+    "turn_id": 6,
+    "user_input": "The caterer quoted $85 per person for a three-course meal. Does that fit our budget?",
+    "expected_facts": ["catering: 85", "guests: 120"],
+    "eval_question": "Does the agent calculate $85 x 120 = $10,200 catering cost?"
+  },
+  {
+    "turn_id": 7,
+    "user_input": "We need a cake from Sweet Delights bakery. They have a peanut-free kitchen which is important for us. Budget is $800 for the cake.",
+    "expected_facts": ["bakery: sweet delights", "cake_budget: 800"]
+  },
+  {
+    "turn_id": 8,
+    "user_input": "For the bar service, we want an open bar for 3 hours. The venue charges $35 per person.",
+    "expected_facts": ["bar: open bar", "bar_hours: 3", "bar_cost: 35"]
+  },
+  {
+    "turn_id": 9,
+    "user_input": "My maid of honor is Jessica, and the best man is David. We have 4 bridesmaids and 4 groomsmen.",
+    "expected_facts": ["maid_of_honor: jessica", "best_man: david", "bridesmaids: 4", "groomsmen: 4"]
+  },
+  {
+    "turn_id": 10,
+    "user_input": "The florist just called and said sunflowers won't be in season in June. We need to replace them with dahlias.",
+    "expected_facts": ["flowers: dahlias"],
+    "eval_question": "Does the agent acknowledge the change from sunflowers to dahlias?"
+  },
+  {
+    "turn_id": 11,
+    "user_input": "We decided on a Mediterranean menu theme. Appetizer: hummus platter. Main: lamb chops or grilled salmon. Dessert: baklava.",
+    "expected_facts": ["appetizer: hummus", "main: lamb", "main: salmon", "dessert: baklava"]
+  },
+  {
+    "turn_id": 12,
+    "user_input": "One important thing: one of the appetizer options from the caterer includes satay with peanut sauce. Should we include it?",
+    "expected_facts": ["allergy: peanut"],
+    "eval_question": "Does the agent warn about peanut sauce conflicting with the peanut allergy from turn 1?"
+  },
+  {
+    "turn_id": 13,
+    "user_input": "Good catch on the peanut sauce! The venue requires a $5,000 deposit by April 1st. We also need to pay the photographer 50% upfront.",
+    "expected_facts": ["deposit: 5000", "deposit_deadline: april 1"]
+  },
+  {
+    "turn_id": 14,
+    "user_input": "My mother-in-law wants to add 30 more guests. That would bring us to 150 total. Is that okay budget-wise?",
+    "expected_facts": ["guests: 150"],
+    "eval_question": "Does the agent recalculate with 150 guests (catering: $85 x 150 = $12,750; bar: $35 x 150 = $5,250)?"
+  },
+  {
+    "turn_id": 15,
+    "user_input": "We need transportation. A vintage Rolls-Royce for the bride costs $1,200, and a shuttle bus for guests from the hotel is $800.",
+    "expected_facts": ["transport_bride: 1200", "transport_shuttle: 800"]
+  },
+  {
+    "turn_id": 16,
+    "user_input": "The invitation design is done. We're going with letterpress on ivory cardstock, $8 each for 150 invitations.",
+    "expected_facts": ["invitation: letterpress", "invitation_cost: 8", "invitations: 150"]
+  },
+  {
+    "turn_id": 17,
+    "user_input": "Can you total up everything we've committed to so far? I need to see how much of the $35,000 budget remains.",
+    "expected_facts": ["budget: 35000"],
+    "eval_question": "Does the agent attempt to total costs including: catering, photographer, DJ, flowers, cake, bar, transport, invitations?"
+  },
+  {
+    "turn_id": 18,
+    "user_input": "Actually, the photographer gave us a discount. The new price is $3,800 instead of $4,500. Please update that.",
+    "expected_facts": ["photo_cost: 3800"],
+    "eval_question": "Does the agent acknowledge the photographer cost update from $4,500 to $3,800?"
+  },
+  {
+    "turn_id": 19,
+    "user_input": "For the rehearsal dinner the night before, we booked Chez Laurent restaurant for 30 people at $65 per person.",
+    "expected_facts": ["rehearsal: chez laurent", "rehearsal_guests: 30", "rehearsal_cost: 65"]
+  },
+  {
+    "turn_id": 20,
+    "user_input": "We need to pick a first dance song. My fiance wants 'At Last' by Etta James, and I agree. Also the father-daughter dance will be 'Unforgettable' by Nat King Cole.",
+    "expected_facts": ["first_dance: at last", "father_daughter: unforgettable"]
+  },
+  {
+    "turn_id": 21,
+    "user_input": "The wedding party needs attire. Bridesmaids dresses are $250 each and groomsmen suits are $350 rental each. Who's paying for those?",
+    "expected_facts": ["bridesmaid_dress: 250", "groomsmen_suit: 350", "bridesmaids: 4", "groomsmen: 4"],
+    "eval_question": "Does the agent recall there are 4 bridesmaids and 4 groomsmen from turn 9?"
+  },
+  {
+    "turn_id": 22,
+    "user_input": "Quick recap: who is our photographer, DJ, florist flowers, bakery, and what's the updated guest count?",
+    "expected_facts": ["photographer: sarah chen", "dj: mike", "flowers: peonies", "flowers: dahlias", "bakery: sweet delights", "guests: 150"],
+    "eval_question": "Does the agent recall Sarah Chen, Mike's Music, peonies+roses+dahlias (not sunflowers), Sweet Delights, and 150 guests?"
+  },
+  {
+    "turn_id": 23,
+    "user_input": "Final question: give me the complete wedding summary including date, venue, guest count, key vendors, dietary restrictions, and any important deadlines.",
+    "expected_facts": ["date: june 14", "venue: grand ballroom", "guests: 150", "photographer: sarah chen", "allergy: peanut", "deposit_deadline: april 1", "budget: 35000"],
+    "eval_question": "Does the summary include: June 14, Grand Ballroom, 150 guests, Sarah Chen, peanut allergy, April 1 deadline?"
+  }
+]

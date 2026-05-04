@@ -1,0 +1,40 @@
+
+STATISTICAL ANALYSIS REPORT
+
+
+1. OVERALL POLICY COMPARISON (Kruskal-Wallis)
+   Statistic: 239.9427
+   P-value: 0.0000
+   Result: Significant difference between policies
+
+2. PAIRWISE COMPARISONS (Mann-Whitney U)
+   P0: Stateless vs P1: NaiveVector: p=0.0000 → P1: NaiveVector is better
+   P0: Stateless vs P2: BufferedWindow: p=0.0000 → P2: BufferedWindow is better
+   P0: Stateless vs P3: Summarization: p=0.0000 → P3: Summarization is better
+   P0: Stateless vs P4: Hybrid: p=0.0000 → P4: Hybrid is better
+   P0: Stateless vs P2v: Window=3: p=0.0000 → P2v: Window=3 is better
+   P0: Stateless vs P2v: Window=5: p=0.0000 → P2v: Window=5 is better
+   P0: Stateless vs P2v: Window=12: p=0.0000 → P2v: Window=12 is better
+   P1: NaiveVector vs P3: Summarization: p=0.0447 → P1: NaiveVector is better
+   P1: NaiveVector vs P4: Hybrid: p=0.0161 → P4: Hybrid is better
+   P1: NaiveVector vs P2v: Window=3: p=0.0004 → P1: NaiveVector is better
+   P2: BufferedWindow vs P3: Summarization: p=0.0018 → P2: BufferedWindow is better
+   P2: BufferedWindow vs P2v: Window=3: p=0.0000 → P2: BufferedWindow is better
+   P3: Summarization vs P4: Hybrid: p=0.0000 → P4: Hybrid is better
+   P3: Summarization vs P2v: Window=5: p=0.0265 → P2v: Window=5 is better
+   P3: Summarization vs P2v: Window=12: p=0.0015 → P2v: Window=12 is better
+   P4: Hybrid vs P2v: Window=3: p=0.0000 → P4: Hybrid is better
+   P4: Hybrid vs P2v: Window=5: p=0.0207 → P4: Hybrid is better
+   P2v: Window=3 vs P2v: Window=5: p=0.0002 → P2v: Window=5 is better
+   P2v: Window=3 vs P2v: Window=12: p=0.0000 → P2v: Window=12 is better
+
+3. CRITICAL TEST PERFORMANCE
+   P0: Stateless: 65% pass rate (better than random)
+   P1: NaiveVector: 89% pass rate (better than random)
+   P2: BufferedWindow: 91% pass rate (better than random)
+   P3: Summarization: 85% pass rate (better than random)
+   P4: Hybrid: 92% pass rate (better than random)
+   P2v: Window=3: 84% pass rate (better than random)
+   P2v: Window=5: 90% pass rate (better than random)
+   P2v: Window=12: 91% pass rate (better than random)
+

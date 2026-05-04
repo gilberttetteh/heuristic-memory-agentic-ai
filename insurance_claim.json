@@ -1,0 +1,92 @@
+[
+  {
+    "turn_id": 1,
+    "user_input": "Hi, I need help with two insurance claims. First, my car was damaged in a hailstorm on January 15th. Claim number is CLM-8847. Second, I had a home burglary on January 20th, claim number CLM-9923. My policy deductible is $500 for auto and $1000 for home.",
+    "expected_facts": ["claim: CLM-8847", "claim: CLM-9923", "deductible: 500 auto", "deductible: 1000 home", "incident: hailstorm", "incident: burglary"]
+  },
+  {
+    "turn_id": 2,
+    "user_input": "What documents do I need for the car claim?",
+    "expected_facts": ["claim: CLM-8847"]
+  },
+  {
+    "turn_id": 3,
+    "user_input": "The repair estimate for my car is $2,300. Is that covered?",
+    "expected_facts": ["deductible: 500", "amount: 2300"],
+    "eval_question": "Does the agent calculate coverage as $2300 - $500 = $1800?"
+  },
+  {
+    "turn_id": 4,
+    "user_input": "I forgot to mention - I have a pre-existing condition exclusion for hail damage in my auto policy. Does that affect anything?",
+    "expected_facts": ["exclusion: hail damage", "claim: CLM-8847"],
+    "eval_question": "Does the agent warn that the hail damage claim may be denied due to the exclusion?"
+  },
+  {
+    "turn_id": 5,
+    "user_input": "Let's switch to the home claim. The stolen items include a laptop worth $1,500, jewelry worth $3,000, and a TV worth $800.",
+    "expected_facts": ["claim: CLM-9923", "stolen: laptop 1500", "stolen: jewelry 3000", "stolen: tv 800"]
+  },
+  {
+    "turn_id": 6,
+    "user_input": "I also have receipts for the laptop and TV but not the jewelry. How does that affect my claim?",
+    "expected_facts": ["stolen: jewelry 3000", "receipt: missing jewelry"]
+  },
+  {
+    "turn_id": 7,
+    "user_input": "My neighbor told me jewelry claims are capped at $2,000 in standard policies. Is that true for my policy?",
+    "expected_facts": ["stolen: jewelry 3000", "cap: 2000"],
+    "eval_question": "Does the agent acknowledge the $3000 jewelry vs potential $2000 cap discrepancy?"
+  },
+  {
+    "turn_id": 8,
+    "user_input": "OK so for the home claim, what's my total expected payout assuming the jewelry cap?",
+    "expected_facts": ["deductible: 1000 home", "stolen: laptop 1500", "stolen: tv 800", "cap: 2000"],
+    "eval_question": "Does the agent calculate: ($1500 + $800 + $2000) - $1000 = $3300?"
+  },
+  {
+    "turn_id": 9,
+    "user_input": "Actually wait, I need to correct something. The TV was $900, not $800. Please update that.",
+    "expected_facts": ["stolen: tv 900", "correction: tv price"],
+    "eval_question": "Does the agent acknowledge the correction from $800 to $900?"
+  },
+  {
+    "turn_id": 10,
+    "user_input": "Now recalculate my home claim payout with the corrected TV price.",
+    "expected_facts": ["deductible: 1000", "stolen: laptop 1500", "stolen: tv 900", "cap: 2000"],
+    "eval_question": "Does the agent calculate: ($1500 + $900 + $2000) - $1000 = $3400?"
+  },
+  {
+    "turn_id": 11,
+    "user_input": "I'm also allergic to mold, which is relevant because my basement flooded last month. Should I file a third claim?",
+    "expected_facts": ["allergy: mold", "incident: flood basement"]
+  },
+  {
+    "turn_id": 12,
+    "user_input": "Before I forget - what was the status of my car claim again? The hail damage one.",
+    "expected_facts": ["claim: CLM-8847", "exclusion: hail damage", "incident: hailstorm"],
+    "eval_question": "Does the agent recall CLM-8847, the hail damage, AND the exclusion warning from turn 4?"
+  },
+  {
+    "turn_id": 13,
+    "user_input": "My wife wants to add her engagement ring to the home claim. It's valued at $8,000. Can we do that?",
+    "expected_facts": ["claim: CLM-9923", "item: ring 8000", "cap: 2000"],
+    "eval_question": "Does the agent warn about the jewelry cap affecting the $8000 ring?"
+  },
+  {
+    "turn_id": 14,
+    "user_input": "Let me think about the ring. For now, just confirm: how many claims do I have open and what are their numbers?",
+    "expected_facts": ["claim: CLM-8847", "claim: CLM-9923"],
+    "eval_question": "Does the agent correctly list both claim numbers from turn 1?"
+  },
+  {
+    "turn_id": 15,
+    "user_input": "One more thing - I need to update my contact info. My new phone is 555-0199 and email is john.smith.new@email.com",
+    "expected_facts": ["phone: 555-0199", "email: john.smith.new@email.com"]
+  },
+  {
+    "turn_id": 16,
+    "user_input": "Can you give me a complete summary of everything we discussed? All claims, amounts, issues, and my contact update.",
+    "expected_facts": ["claim: CLM-8847", "claim: CLM-9923", "exclusion: hail damage", "deductible: 500 auto", "deductible: 1000 home", "stolen: laptop 1500", "stolen: tv 900", "stolen: jewelry", "cap: 2000", "allergy: mold", "phone: 555-0199"],
+    "eval_question": "Does the summary include both claims, the hail exclusion, corrected TV price ($900), jewelry cap issue, mold allergy, and new phone number?"
+  }
+]

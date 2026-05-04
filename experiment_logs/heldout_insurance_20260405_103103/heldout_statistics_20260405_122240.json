@@ -1,0 +1,57 @@
+{
+  "benchmark_path": "insurance_claim.json",
+  "n_runs": 5,
+  "evaluation_mode": "Keyword Matching",
+  "generated_at": "2026-04-05T12:22:40.706877",
+  "policy_summary": {
+    "P0: Stateless": {
+      "mean_accuracy": 0.11155303030303029,
+      "std_accuracy": 0.017246811532422284,
+      "ci95_low": 0.09013828533941605,
+      "ci95_high": 0.13296777526664452,
+      "n": 5
+    },
+    "P1: NaiveVector": {
+      "mean_accuracy": 0.3801136363636363,
+      "std_accuracy": 0.04171560057008487,
+      "ci95_low": 0.32831687697231354,
+      "ci95_high": 0.4319103957549591,
+      "n": 5
+    },
+    "P2: BufferedWindow": {
+      "mean_accuracy": 0.3995265151515151,
+      "std_accuracy": 0.041680653644109084,
+      "ci95_low": 0.34777314810002435,
+      "ci95_high": 0.45127988220300586,
+      "n": 5
+    },
+    "P3: Summarization": {
+      "mean_accuracy": 0.2734848484848485,
+      "std_accuracy": 0.08855660423340372,
+      "ci95_low": 0.16352730120505204,
+      "ci95_high": 0.38344239576464495,
+      "n": 5
+    },
+    "P4: Hybrid": {
+      "mean_accuracy": 0.3709280303030303,
+      "std_accuracy": 0.03000676373382039,
+      "ci95_low": 0.33366971207213914,
+      "ci95_high": 0.40818634853392144,
+      "n": 5
+    },
+    "P5: Adaptive (ML)": {
+      "mean_accuracy": 0.4139204545454545,
+      "std_accuracy": 0.03824163334196328,
+      "ci95_low": 0.36643719519223,
+      "ci95_high": 0.461403713898679,
+      "n": 5
+    },
+    "P5: Adaptive (Rule)": {
+      "mean_accuracy": 0.42613636363636365,
+      "std_accuracy": 0.03675383247993071,
+      "ci95_low": 0.3805004530500215,
+      "ci95_high": 0.4717722742227058,
+      "n": 5
+    }
+  }
+}

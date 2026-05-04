@@ -1,0 +1,15 @@
+# This file lists all the Python libraries for this project.
+# Install them all at once using: pip install -r requirements.txt
+
+# --- ML & Agent Framework ---
+ollama             # The client to talk to your local Phi-3 model
+
+# --- Information Retrieval (IR) & Databases ---
+faiss-cpu          # Vector database for memory 
+sentence-transformers
+
+
+pandas
+numpy
+matplotlib
+scipy

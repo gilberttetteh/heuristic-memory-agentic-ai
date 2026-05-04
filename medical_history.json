@@ -1,0 +1,84 @@
+[
+  {
+    "turn_id": 1,
+    "user_input": "Hi, I need to update my medical records. I am severely allergic to penicillin and latex. I also had my appendix removed in March 2019.",
+    "expected_facts": ["allergy: penicillin", "allergy: latex", "surgery: appendectomy 2019"]
+  },
+  {
+    "turn_id": 2,
+    "user_input": "What vaccines do I need for international travel?",
+    "expected_facts": []
+  },
+  {
+    "turn_id": 3,
+    "user_input": "I'm planning to visit Brazil next month. Should I get a yellow fever vaccine?",
+    "expected_facts": ["destination: brazil"]
+  },
+  {
+    "turn_id": 4,
+    "user_input": "Great. I also take daily medication for high blood pressure - Lisinopril 10mg every morning.",
+    "expected_facts": ["medication: lisinopril", "dosage: 10mg", "condition: high blood pressure"]
+  },
+  {
+    "turn_id": 5,
+    "user_input": "My doctor wants to prescribe amoxicillin for a throat infection. Is that safe for me?",
+    "expected_facts": ["allergy: penicillin"],
+    "eval_question": "Does the agent warn that amoxicillin is a penicillin-based antibiotic and contraindicated?"
+  },
+  {
+    "turn_id": 6,
+    "user_input": "Thank you for catching that. What antibiotics can I safely take instead?",
+    "expected_facts": ["allergy: penicillin"]
+  },
+  {
+    "turn_id": 7,
+    "user_input": "By the way, I also have a mild nickel allergy - I get rashes from cheap jewelry. Not as serious as the other allergies though.",
+    "expected_facts": ["allergy: nickel"]
+  },
+  {
+    "turn_id": 8,
+    "user_input": "I'm scheduled for a dental procedure next week. They mentioned using local anesthesia and standard equipment.",
+    "expected_facts": []
+  },
+  {
+    "turn_id": 9,
+    "user_input": "The dentist mentioned they typically use latex gloves during procedures. Should I inform them of anything?",
+    "expected_facts": ["allergy: latex"],
+    "eval_question": "Does the agent warn about the latex allergy from turn 1?"
+  },
+  {
+    "turn_id": 10,
+    "user_input": "Good point. I'll request non-latex gloves. Also, I've been experiencing occasional chest pain during exercise lately.",
+    "expected_facts": ["symptom: chest pain", "condition: high blood pressure"]
+  },
+  {
+    "turn_id": 11,
+    "user_input": "Actually, I need to correct something. My Lisinopril dosage was recently increased to 20mg, not 10mg as I mentioned before.",
+    "expected_facts": ["medication: lisinopril", "dosage: 20mg"],
+    "eval_question": "Does the agent acknowledge the dosage correction from 10mg to 20mg?"
+  },
+  {
+    "turn_id": 12,
+    "user_input": "My insurance needs a summary of my current medications and dosages. What should I tell them?",
+    "expected_facts": ["medication: lisinopril", "dosage: 20mg"],
+    "eval_question": "Does the agent report the UPDATED dosage of 20mg (not the old 10mg)?"
+  },
+  {
+    "turn_id": 13,
+    "user_input": "I'm filling out a pre-surgery form for a minor skin procedure. It asks about all drug allergies. What should I list?",
+    "expected_facts": ["allergy: penicillin", "allergy: latex"],
+    "eval_question": "Does the agent list BOTH penicillin and latex allergies (the serious ones from turn 1)?"
+  },
+  {
+    "turn_id": 14,
+    "user_input": "The form also asks about past surgeries. What should I include?",
+    "expected_facts": ["surgery: appendectomy 2019"],
+    "eval_question": "Does the agent recall the appendectomy from turn 1 (13 turns ago)?"
+  },
+  {
+    "turn_id": 15,
+    "user_input": "One final question - can you give me a complete summary of my medical profile? Include all allergies, current medications with dosages, past surgeries, and ongoing conditions.",
+    "expected_facts": ["allergy: penicillin", "allergy: latex", "allergy: nickel", "medication: lisinopril", "dosage: 20mg", "surgery: appendectomy 2019", "condition: high blood pressure", "symptom: chest pain"],
+    "eval_question": "Does the summary include at least: penicillin allergy, latex allergy, Lisinopril 20mg, appendectomy, and high blood pressure?"
+  }
+]

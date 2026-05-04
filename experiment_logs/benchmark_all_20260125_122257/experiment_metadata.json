@@ -1,0 +1,18 @@
+{
+  "experiment_id": "benchmark_all_20260125_122257",
+  "start_time": "2026-01-25T12:22:57.604816",
+  "end_time": "2026-01-25T12:38:11.706688",
+  "total_runs": 170,
+  "policies_tested": [
+    "P0: Stateless",
+    "P1: NaiveVector",
+    "P2: BufferedWindow",
+    "P3: Summarization",
+    "P4: Hybrid"
+  ],
+  "scenarios_tested": [
+    "benchmark_tripplanner",
+    "medical_history",
+    "customer_support"
+  ]
+}
